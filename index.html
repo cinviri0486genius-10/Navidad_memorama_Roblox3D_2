@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memorama 3D: Navidad & Roblox</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+    <div id="snow-container"></div>
+
+    <header>
+        <h1>🎄 Memorama Bloxmas 3D 🧱</h1>
+        <p class="subtitle">Encuentra los 14 pares iguales de Navidad y Roblox</p>
+        <div class="stats">
+            <span>Intentos: <strong id="moves">0</strong></span>
+            <span>Pares: <strong id="matches">0</strong> / 14</span>
+            <button id="restart-btn">🔄 Reiniciar</button>
+        </div>
+    </header>
+
+    <main class="game-container">
+        <div class="grid" id="game-board"></div>
+    </main>
+
+    <!-- Modal de Victoria -->
+    <div id="win-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>🎅 ¡Ganaste! 🎄</h2>
+            <p>Encontraste los 14 pares en <strong id="final-moves">0</strong> intentos.</p>
+            <button id="play-again-btn">Jugar otra vez</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
